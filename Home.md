@@ -2,7 +2,8 @@
 
 Welcome to the TravelPouch wiki! This space contains important documentation and guides related to the project.
 
-
+# Figma
+[Figma](https://www.figma.com/design/YuiGYMdNgmQvGQmh4OyMwo/TravelPouch-Figma?node-id=0-1&t=5NVWOtsGDr8FJOUI-1)
 # Report
 [Stand-up Meeting Notes](https://docs.google.com/spreadsheets/d/1O2MFvN8e478Z4MxiYyPA1_pdMcvIkpQ4HcL3MRNldI0/edit?usp=sharing)
 
