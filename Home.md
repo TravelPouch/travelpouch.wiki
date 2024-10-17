@@ -16,3 +16,5 @@ Individual report :
 
 [individual Retrospective Alexandre](https://docs.google.com/spreadsheets/d/1hjcjDmZdZhLoclLLzO6cWLqRzw17VoZo/edit?usp=sharing&ouid=105085492404492562067&rtpof=true&sd=true)
 
+[individual Retrospective Stefan](https://docs.google.com/spreadsheets/d/10WzPxXYbL8D2vVeJyyvbqbZa-WwPEYDvF0el9XOmdp8/edit?usp=sharing)
+
