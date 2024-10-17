@@ -6,6 +6,8 @@ Welcome to the TravelPouch wiki! This space contains important documentation and
 [Figma](https://www.figma.com/design/YuiGYMdNgmQvGQmh4OyMwo/TravelPouch-Figma?node-id=0-1&t=5NVWOtsGDr8FJOUI-1)
 # Report
 [Stand-up Meeting Notes](https://docs.google.com/spreadsheets/d/1O2MFvN8e478Z4MxiYyPA1_pdMcvIkpQ4HcL3MRNldI0/edit?usp=sharing)
+
 [Team Retrospective](https://docs.google.com/spreadsheets/d/1YCUgf8J5dy1uAMKoGtODWsygOApVLGN5byme5UQ0VbI/edit?usp=sharing)
+
 [individual Retrospective Victor](https://docs.google.com/spreadsheets/d/1RkYBo5Z4b4DXpZojOPFweFv8doTXOTUO/edit?gid=2130195989#gid=2130195989)
 
