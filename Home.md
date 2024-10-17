@@ -2,8 +2,11 @@
 
 Welcome to the TravelPouch wiki! This space contains important documentation and guides related to the project.
 
-# Figma
+# Usefull links
+[Scrum board](https://github.com/orgs/TravelPouch/projects/1/views/1)
+
 [Figma](https://www.figma.com/design/YuiGYMdNgmQvGQmh4OyMwo/TravelPouch-Figma?node-id=0-1&t=5NVWOtsGDr8FJOUI-1)
+
 # Report
 [Stand-up Meeting Notes](https://docs.google.com/spreadsheets/d/1O2MFvN8e478Z4MxiYyPA1_pdMcvIkpQ4HcL3MRNldI0/edit?usp=sharing)
 
@@ -12,11 +15,11 @@ Welcome to the TravelPouch wiki! This space contains important documentation and
 
 Individual report : 
 
-[individual Retrospective Victor](https://docs.google.com/spreadsheets/d/1RkYBo5Z4b4DXpZojOPFweFv8doTXOTUO/edit?gid=2130195989#gid=2130195989)
+[Individual Retrospective Victor](https://docs.google.com/spreadsheets/d/1RkYBo5Z4b4DXpZojOPFweFv8doTXOTUO/edit?gid=2130195989#gid=2130195989)
 
-[individual Retrospective Alexandre](https://docs.google.com/spreadsheets/d/1hjcjDmZdZhLoclLLzO6cWLqRzw17VoZo/edit?usp=sharing&ouid=105085492404492562067&rtpof=true&sd=true)
+[Individual Retrospective Alexandre](https://docs.google.com/spreadsheets/d/1hjcjDmZdZhLoclLLzO6cWLqRzw17VoZo/edit?usp=sharing&ouid=105085492404492562067&rtpof=true&sd=true)
 
-[individual Retrospective Stefan](https://docs.google.com/spreadsheets/d/10WzPxXYbL8D2vVeJyyvbqbZa-WwPEYDvF0el9XOmdp8/edit?usp=sharing)
+[Individual Retrospective Stefan](https://docs.google.com/spreadsheets/d/10WzPxXYbL8D2vVeJyyvbqbZa-WwPEYDvF0el9XOmdp8/edit?usp=sharing)
 
-[individual Retrospective Yassine](https://docs.google.com/spreadsheets/d/1waRBzwYPc4zDJSi0gfhmfdf-5vptMIAV/edit?gid=1656718823#gid=1656718823)
+[Individual Retrospective Antoine](https://docs.google.com/spreadsheets/d/1wlnFO993QBeexyVbmxVQhArDxwO7Z8V2/edit?usp=drive_link&ouid=110783410135998842794&rtpof=true&sd=true)
 
