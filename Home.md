@@ -18,3 +18,5 @@ Individual report :
 
 [individual Retrospective Stefan](https://docs.google.com/spreadsheets/d/10WzPxXYbL8D2vVeJyyvbqbZa-WwPEYDvF0el9XOmdp8/edit?usp=sharing)
 
+[individual Retrospective Yassine](https://docs.google.com/spreadsheets/d/1waRBzwYPc4zDJSi0gfhmfdf-5vptMIAV/edit?gid=1656718823#gid=1656718823)
+
