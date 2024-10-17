@@ -11,3 +11,5 @@ Welcome to the TravelPouch wiki! This space contains important documentation and
 
 [individual Retrospective Victor](https://docs.google.com/spreadsheets/d/1RkYBo5Z4b4DXpZojOPFweFv8doTXOTUO/edit?gid=2130195989#gid=2130195989)
 
+[individual Retrospective Alexandre](https://docs.google.com/spreadsheets/d/1hjcjDmZdZhLoclLLzO6cWLqRzw17VoZo/edit?usp=sharing&ouid=105085492404492562067&rtpof=true&sd=true)
+
