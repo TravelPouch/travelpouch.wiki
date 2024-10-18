@@ -7,13 +7,14 @@ Welcome to the TravelPouch wiki! This space contains important documentation and
 
 [Figma](https://www.figma.com/design/YuiGYMdNgmQvGQmh4OyMwo/TravelPouch-Figma?node-id=0-1&t=5NVWOtsGDr8FJOUI-1)
 
-# Report
+# Reports
+
+## Team reports
 [Stand-up Meeting Notes](https://docs.google.com/spreadsheets/d/1O2MFvN8e478Z4MxiYyPA1_pdMcvIkpQ4HcL3MRNldI0/edit?usp=sharing)
 
 [Team Retrospective](https://docs.google.com/spreadsheets/d/1YCUgf8J5dy1uAMKoGtODWsygOApVLGN5byme5UQ0VbI/edit?usp=sharing)
 
-
-Individual report : 
+## Individual reports
 
 [Individual Retrospective Victor](https://docs.google.com/spreadsheets/d/1RkYBo5Z4b4DXpZojOPFweFv8doTXOTUO/edit?gid=2130195989#gid=2130195989)
 
@@ -24,4 +25,7 @@ Individual report :
 [Individual Retrospective Antoine](https://docs.google.com/spreadsheets/d/1wlnFO993QBeexyVbmxVQhArDxwO7Z8V2/edit?usp=drive_link&ouid=110783410135998842794&rtpof=true&sd=true)
 
 [individual Retrospective Yassine](https://docs.google.com/spreadsheets/d/1waRBzwYPc4zDJSi0gfhmfdf-5vptMIAV/edit?gid=1656718823#gid=1656718823)
+
+# Architecture Diagram
+![image](https://github.com/user-attachments/assets/0fddfd8f-6a2e-45a7-a839-33193efa713f)
 
