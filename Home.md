@@ -26,6 +26,8 @@ Welcome to the TravelPouch wiki! This space contains important documentation and
 
 [individual Retrospective Yassine](https://docs.google.com/spreadsheets/d/1waRBzwYPc4zDJSi0gfhmfdf-5vptMIAV/edit?gid=1656718823#gid=1656718823)
 
+[individual Retrospective Sylvain](https://docs.google.com/spreadsheets/d/10RAp31MawIeHI6KqTbI5pC7viMNoj8Xw/edit?usp=sharing&ouid=102881309196940576275&rtpof=true&sd=true)
+
 # Architecture Diagram
 ![image](https://github.com/user-attachments/assets/0fddfd8f-6a2e-45a7-a839-33193efa713f)
 
