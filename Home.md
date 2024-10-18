@@ -9,6 +9,8 @@ Welcome to the TravelPouch wiki! This space contains important documentation and
 
 [Figma M1](https://www.figma.com/design/YuiGYMdNgmQvGQmh4OyMwo/TravelPouch-Figma?version-id=6881852471&node-id=99-317&node-type=canvas&t=XdDM5rj5Q8rOME1i-0)
 
+[M1 APK build](https://github.com/TravelPouch/travelpouch/actions/runs/11400292828)
+
 # Reports
 
 ## Team reports
