@@ -6,6 +6,7 @@ Welcome to the TravelPouch wiki! This space contains important documentation and
 [Scrum board](https://github.com/orgs/TravelPouch/projects/1/views/1)
 
 [Figma](https://www.figma.com/design/YuiGYMdNgmQvGQmh4OyMwo/TravelPouch-Figma?node-id=0-1&t=5NVWOtsGDr8FJOUI-1)
+
 [Figma M1](https://www.figma.com/design/YuiGYMdNgmQvGQmh4OyMwo/TravelPouch-Figma?version-id=6881852471&node-id=99-317&node-type=canvas&t=XdDM5rj5Q8rOME1i-0)
 
 # Reports
