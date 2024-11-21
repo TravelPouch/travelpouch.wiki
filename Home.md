@@ -20,7 +20,7 @@ Welcome to the TravelPouch wiki! This space contains important documentation and
 
 ## Individual reports
 
-[Individual Retrospective Victor](https://docs.google.com/spreadsheets/d/1RkYBo5Z4b4DXpZojOPFweFv8doTXOTUO/edit?gid=2130195989#gid=2130195989)
+[Individual Retrospective Victor](https://docs.google.com/spreadsheets/d/13rQOGHI-UIrybyVA6HCkYt7T7FJ8pXGK/edit?usp=sharing&ouid=107051039876058419006&rtpof=true&sd=true)
 
 [Individual Retrospective Alexandre](https://docs.google.com/spreadsheets/d/1hjcjDmZdZhLoclLLzO6cWLqRzw17VoZo/edit?usp=sharing&ouid=105085492404492562067&rtpof=true&sd=true)
 
