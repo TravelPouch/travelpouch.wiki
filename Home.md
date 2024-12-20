@@ -22,7 +22,8 @@ Welcome to the TravelPouch wiki! This space contains important documentation and
 
 [Individual Retrospective Victor](https://docs.google.com/spreadsheets/d/13rQOGHI-UIrybyVA6HCkYt7T7FJ8pXGK/edit?usp=sharing&ouid=107051039876058419006&rtpof=true&sd=true)
 
-[Individual Retrospective Alexandre](https://docs.google.com/spreadsheets/d/1hjcjDmZdZhLoclLLzO6cWLqRzw17VoZo/edit?usp=sharing&ouid=105085492404492562067&rtpof=true&sd=true)
+[Individual Retrospective Alexandre](https://docs.google.com/spreadsheets/d/1hjcjDmZdZhLoclLLzO6cWLqRzw17VoZo/edit?usp=sharing&ouid=105085492404492562067&rtp
+
 
 [Individual Retrospective Stefan](https://docs.google.com/spreadsheets/d/10WzPxXYbL8D2vVeJyyvbqbZa-WwPEYDvF0el9XOmdp8/edit?usp=sharing)
 
@@ -36,4 +37,5 @@ Welcome to the TravelPouch wiki! This space contains important documentation and
 
 # Architecture Diagram
 ![image](https://github.com/user-attachments/assets/0fddfd8f-6a2e-45a7-a839-33193efa713f)
-
+![MVVM diagram swent final](https://github.com/user-attachments/assets/0c680de3-b2b6-4b88-ad40-3991bfdf2858)
+of=true&sd=true)
