@@ -36,6 +36,4 @@ Welcome to the TravelPouch wiki! This space contains important documentation and
 [individual Retrospective Arthur](https://docs.google.com/spreadsheets/d/1_Radfsc7k8Z9xZASCkfDwJAyMf15uK9_cVa5c1MS7z0/edit?gid=1879341638#gid=1879341638)
 
 # Architecture Diagram
-![image](https://github.com/user-attachments/assets/0fddfd8f-6a2e-45a7-a839-33193efa713f)
 ![MVVM diagram swent final](https://github.com/user-attachments/assets/0c680de3-b2b6-4b88-ad40-3991bfdf2858)
-of=true&sd=true)
